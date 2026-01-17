@@ -1,0 +1,6 @@
+tag : count 
+#happy:3
+#shopping:1
+#angry:1
+#love:1
+#bad:1
